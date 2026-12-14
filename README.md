@@ -2,6 +2,10 @@
 
 Presentations and Examples from the Las Vegas iOS Developer Meetups
 
+##### 2026-12-15 (A Frank Discussion on AI's Impact on iOS Apps and Software Development)
+
+This month's slides are just a collection of questions we can use as starting points for our discussion.
+
 ##### 2026-10-20 (SwiftUI Performance Gotchas)
 
 A presentation, example code, and discussion that show some easily created performance problems when creating SwiftUI views. In simple views on newer devices you might not see the performance problems but when you start throwing real data things get bad fast.
